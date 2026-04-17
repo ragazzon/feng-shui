@@ -1,0 +1,12 @@
+# Arquivos temporários e raw
+wiki_fengshui_raw.html
+*.tmp
+*.bak
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+*.swp
